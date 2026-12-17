@@ -1,0 +1,40 @@
+{
+  "phase": "baseline",
+  "test": "rest",
+  "started_utc": "2026-12-17T21:39:28.094313+00:00",
+  "duration_requested_s": 120.0,
+  "rate_requested_hz": 100.0,
+  "n_samples": 12000,
+  "rate_actual_hz": 100.0,
+  "controller": {
+    "name": "DualSense Wireless Controller",
+    "guid": "030057564c050000e60c000000006800",
+    "model": "CFI-ZCT1W",
+    "serial": "F21500VYP10402994"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.15.3",
+    "pygame": "2.5.8",
+    "sdl": "2.32.10"
+  },
+  "notes": "segunda toma, mando sin tocar",
+  "summary": {
+    "lx": {
+      "mean": -0.870582,
+      "stdev": 0.056455,
+      "min": -0.976471,
+      "max": -0.560791,
+      "max_abs": 0.976471
+    },
+    "ly": {
+      "mean": 0.011749,
+      "stdev": 0.0,
+      "min": 0.011749,
+      "max": 0.011749,
+      "max_abs": 0.011749
+    }
+  },
+  "csv_file": "baseline_rest_20261217T213928Z.csv",
+  "csv_sha256": "758666d57156b3d5364e58ec7ca87dd8c0ce0cb59c779d5f6b1711ddb2521f73"
+}
